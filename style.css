@@ -1,0 +1,93 @@
+@font-face{font-family:Book;src:url(eb-garamond-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Book;font-style:italic;src:url(eb-garamond-latin-400-italic.woff2);font-display:swap}
+@font-face{font-family:Plex;src:url(ibm-plex-sans-latin-400-normal.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#080d0b;color:#dedecd;font:clamp(20px,1.52vw,25px)/1.46 Book,Georgia,serif}
+a{color:inherit;text-decoration:none}
+a:hover,.link,#about a{text-decoration:underline;text-underline-offset:.32em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid #fff4ac;outline-offset:6px}
+h1,h2,p{margin:0;font-weight:400}
+p+p{margin-top:1em}
+img{display:block;max-width:100%;height:auto}
+header,footer,nav,header a{display:flex;align-items:center;gap:clamp(20px,3vw,60px)}
+header,footer{justify-content:space-between;padding:34px 5vw;font:15px Plex,Arial,sans-serif}
+header{position:absolute;inset:0 0 auto;z-index:3;text-shadow:0 1px 5px black}
+header a{gap:15px}
+header img:not([width="34"]),footer img{width:139px}
+header span,.small{font:12px/1.5 Plex,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase}
+header b{font-weight:400;margin:0 .55em;color:#a4ae95}
+footer{border-top:1px solid #303733;padding-block:54px}
+.hero,#river,.water{position:relative;isolation:isolate}
+.hero{height:100vh;height:100svh;min-height:350px;overflow:hidden}
+picture,#forest{display:block;position:absolute;inset:0;z-index:-1}
+picture img{height:100%;width:100%;object-fit:cover;object-position:66.72% 50%}
+#forest{isolation:isolate;filter:brightness(1.17)}
+#forest:focus-visible{outline-offset:-5px}
+.beam,.eye{display:none}
+.lit .beam,.lit .eye{display:block}
+.beam{filter:brightness(2.1);mask-image:radial-gradient(circle var(--radius) at var(--x) var(--y),black,rgba(0,0,0,.76) 33%,transparent)}
+.eye{filter:brightness(2.25);mask-image:radial-gradient(circle var(--spot) at var(--cx) var(--cy),black 50%,transparent)}
+.title{position:absolute;top:41%;left:8%;width:43%;transform:translateY(-50%);pointer-events:none;text-shadow:0 2px 9px #000,0 0 22px #000}
+.title h1{margin:1.6vw 0 1.3vw;filter:drop-shadow(0 2px 7px #000)}
+.title img{width:100%}
+.title em{font-size:clamp(23px,2vw,40px)}
+.enter{position:absolute;left:8%;bottom:0;display:flex;gap:18px;align-items:flex-start;padding-top:8px;text-shadow:0 1px 4px black}
+.enter:before{content:'';height:10vh;width:1px;background:#cccfb6}
+.enter:focus-visible{bottom:10px}
+#river{min-height:max(100vh,60vw);display:flex;align-items:center;padding:10vh 7vw 10vh 56vw}
+#river img{object-position:26% 48%}
+#river:before,.water:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 32%,#040907eb 65%)}
+#river picture,.water picture{z-index:-2}
+#river picture{filter:brightness(1.24)}
+h2{font-size:clamp(35px,3.2vw,59px);line-height:1.06;text-wrap:balance;margin-bottom:.72em}
+.link{display:inline-block;font:16px/1.6 Plex,Arial,sans-serif;margin-top:2em;color:#c7d2ba}
+.water{min-height:100vh;display:flex;align-items:center;padding:10vh 62% 10vh 8%}
+.water img{object-position:63% 38%}
+.water:before{background:linear-gradient(90deg,#060b09cf,transparent 51%)}
+.replay{font-size:1.18em}
+.replay h2{margin-bottom:2em}
+.close{padding:24vh 5vw;text-align:center;font:italic clamp(28px,3.5vw,70px)/1.23 Book,Georgia,serif}
+#about{margin:0 8%;padding:8vh 0 12vh;border-top:1px solid #303733;display:grid;grid-template-columns:36% 1fr}
+#about div{max-width:52ch}
+.credit{font:15px/1.65 Plex,Arial,sans-serif;color:#adb8af;margin-top:2.4em}
+article{font-size:22px;line-height:1.57;max-width:62ch;width:88%;margin:auto;padding:170px 0 120px}
+article h1{font-size:clamp(48px,5.4vw,84px);line-height:1;margin:.36em 0 .64em;text-wrap:balance}
+article nav{display:grid;gap:.65em;justify-items:start;font:16px/1.35 Plex,Arial,sans-serif;color:#bbcbb8;border-block:1px solid #344039;padding:24px 0}
+article section{padding-top:76px;position:relative}
+article h2{font-size:1.85em}
+aside{display:none}
+@media(min-width:1250px){
+aside{display:block;position:absolute;right:109%;width:8em;font:italic 29px/1.2 Book,Georgia,serif;color:#a1b4a0;top:44%}
+}
+@media(max-aspect-ratio:1/1),(max-width:900px){
+.title{left:7%;top:28%;width:min(86%,540px)}
+.title h1{margin:22px 0 15px}
+#river,.water{display:block;padding:0;min-height:0}
+#river:before,.water:before{display:none}
+#river picture,.water picture{position:relative;height:76svh;mask-image:linear-gradient(black 84%,transparent)}
+.story,.replay{padding:28px 7% 84px;max-width:660px;margin:auto}
+.replay{padding-bottom:0}
+#about{display:block}
+}
+@media(max-width:600px){
+header,footer{font-size:14px;padding:22px 6%}
+header span,.small{font-size:10px;letter-spacing:.14em}
+header a{gap:7px}
+header img[width="34"]{width:24px}
+header b{margin:0 .15em}
+header img:not([width="34"]){width:112px}
+footer{align-items:start;flex-direction:column;padding-block:44px}
+footer nav{flex-wrap:wrap}
+.close{padding:18vh 3vw;font-size:6.1vw}
+article{font-size:20px;padding-top:125px}
+article h2{font-size:1.65em}
+}
+@media(prefers-reduced-motion:reduce){.lit .beam,.lit .eye{display:none}}
+@media(max-height:550px) and (orientation:landscape){
+header{padding:12px 5vw}
+.title{top:49%;left:6%;width:43%}
+.title h1{margin:12px 0}
+.title em{font-size:20px}
+.small,header span{font-size:10px}
+}
+article section{scroll-margin-top:12px}

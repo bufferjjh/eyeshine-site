@@ -1,0 +1,43 @@
+#splash The jaguar heard it both times
+Seven seconds in, a capybara steps into the shallows. Across the river a jaguar turns away from the tree it was making for. I run the crossing again with a less hungry cat. Same step, same splash. This time the jaguar keeps walking.
+
+There’s no player in either run.
+
+If all I had was the second walk, I’d have a hard time telling whether the hearing worked. That’s a lovely problem to have in a game about being hunted. You’re going to spend a fair bit of time trying to answer that very question from the other bank.
+
+Here’s what the cat gets. A little after the foot goes in, it gets a rough bearing and a rough distance. In the first run its best guess is almost two metres off. Already there are two places in this forest where the capybara might be. There’s the place where it is, and there’s the place the jaguar would go to look.
+
+The longer the cat takes to get there, the less useful that guess becomes. At some point even a hungry animal has better things to do. Eleven seconds into the run the cat is heading back toward cover. It still remembers the splash.
+
+I wanted to know how much of that bend in the walk I could put down to one wet foot. Suppress just the sound and the capybara takes exactly the same route to drink. The two paths of the jaguar draw apart by as much as 2.69 metres.
+
+This is a controlled prototype on one riverbank. It tells me I can separate hearing, remembering and having a reason to turn. How much a real jaguar would care about that splash is still an open question.
+
+#water Where does it go when you leave?
+In a separate experiment I let an hour go by without a player. Just shy of half an hour in, the animal sets out for water. It drinks, then goes looking for cover. Later it spends nearly eleven minutes in one spot.
+
+I like that long stretch of nothing. I’m also suspicious of it. The animal has very few places to go. It can only travel in straight lines between places it can reach. It gets thirsty as time passes, recovers from fatigue at rest and has a preference for familiar ground. Give it a different history and a different set of needs and it spends the hour differently.
+
+For each of five starting seeds I put a silent observer behind the roots and left them there. Every recorded frame of the animal’s behavior matched the corresponding run with nobody there.
+
+I want you to be able to get across the water in perfect peace because the cat has had a drink and gone somewhere else. Eventually I’d like the reasons to reach much farther upriver. Imagine a flood taking out the easy approach to the ford. Days later, in dry weather, you find a twist of grass caught in a fork above your head.
+
+#roots What can fifteen centimetres reveal?
+“Behind the roots” is doing a lot of work here. If you lean out to look across the ford, how far can you go before you give yourself away?
+
+In one test I took a line from eye height to a marker across the water at eighteen positions along the bank. At 2.50 metres sideways from the start it still hit a root. At the next sample, 2.65 metres, it went clear.
+
+Somewhere in those fifteen centimetres a straight line gets through. Try picking out a stationary ear among wet leaves and you’ll appreciate how little that says about the instant you’d notice a cat.
+
+Even that modest answer matters. You can press your shoulder against a root, look along its edge and make a judgment about what can see you. If the surface that stops your body ends short of the bark, or the animal can see through the last handspan of wood, you’ll learn to distrust the tree.
+
+#paw A footprint is a promise
+I want the step you hear in the dark, the print you find in the mud and the paw coming down on rewind to be three ways of finding the same moment.
+
+One study gave me a beautifully clean result. While a paw was supposed to be planted, its target didn’t slide at all. At one point that left the front paw target nearly a metre out from its shoulder, measured horizontally. The recording was missing turns during long stops. I’d checked the paw against the ground and missed what the rest of the cat had to do to get there.
+
+Now put your own foot on a fallen trunk. In another test eleven successive loads stood in for a walk along the wood. Partway across, save the state and run from there again. Some restored runs differed enough to warrant investigation. Could a reload change your footing? A sequence of weights can flag the question. It can’t tell me what you’d do to keep your balance.
+
+The plan is to share one C++ simulation between a program that can run the forest without drawing it and a game in which Unreal would present those same events. A branch that fell across your escape route should be there whether anyone saw it fall. I want a replay after death to let you go back through the history of that particular hunt and see when your way out closed.
+
+My test for photorealism in motion on a mainstream PC is a wet paw meeting its reflection. Watch the last sliver of dark water between the two. It should disappear just as the weight comes down.
